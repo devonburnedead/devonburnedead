@@ -1,12 +1,14 @@
 ### Hi, I'm Devon
 
-I build revenue operations and GTM systems: CRM builds and admin, lead routing and enrichment, reporting and forecasting, and comp plans. These days most of that work runs through AI automation, with n8n for client builds and Python or small models where a workflow needs judgment.
+I build developer tools, AI automation systems, and local-first apps on Arch Linux (Omarchy). Most of my work lives in Python, TypeScript, and shell scripts—with small local models or LLM judges where workflows need judgment without high inference cost.
 
-**Projects here**
+**Open source projects**
 
-- [mailsort](https://github.com/devonburnedead/mailsort): an AI inbox triage job. A classifier labels every new mail, noise gets archived, and anything that needs a reply raises an alert. The same pattern works for routing inbound leads and replies.
-- [xworth](https://github.com/devonburnedead/xworth): a browser extension that scores X posts from red to green. Scores come from an LLM judge first, which then gets distilled into a small local model that runs in about 20 ms per post. Lead scoring can use the same trick to keep costs down.
+- **cq** (`cq-cli`): zero-dependency polyglot CLI for cognitive and cyclomatic complexity, nesting depth, and `git diff` complexity deltas across Python (AST) and brace languages (JS/TS/Go/Rust/C/C++/Java).
+- [xworth](https://github.com/devonburnedead/xworth): Chrome/Brave extension that scores X posts red to green by signal using a distilled local EmbeddingGemma ridge head (~20 ms/post on Ollama), Qwen via llama.cpp, or an LLM judge, and locks the feed to Following.
+- [mailsort](https://github.com/devonburnedead/mailsort): AI inbox triage daemon over Gmail IMAP + systemd timer that classifies incoming mail in parallel, archives noise, and logs/notifies on messages that need action.
+- [standard](https://github.com/devonburnedead/standard): zero-build offline PWA (Preact + htm + service worker) combining daily habit streaks, lift progression, and meal tracking in one phone app.
 
-**Stack:** Python, JavaScript, n8n, LLM APIs, Ollama, systemd
+**Environment & stack:** Arch Linux / Omarchy (Hyprland), Python, TypeScript/JavaScript, llama.cpp, Ollama, n8n, systemd
 
 **Site:** [azimuthflow.vercel.app](https://azimuthflow.vercel.app) · **Email:** devon.azimuthflow@gmail.com
